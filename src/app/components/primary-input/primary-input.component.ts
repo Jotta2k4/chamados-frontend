@@ -20,9 +20,10 @@ type InputTypes = 'text' | 'email' | 'password';
   styleUrl: './primary-input.component.scss'
 })
 export class PrimaryInputComponent implements ControlValueAccessor {
+  disabled: boolean = false;
 
   setDisabledState?(isDisabled: boolean): void {
-    throw new Error('Method not implemented.');
+    this.disabled = isDisabled;
   }
   @Input() type: InputTypes = 'text';
   @Input() placeholder: string = '';
