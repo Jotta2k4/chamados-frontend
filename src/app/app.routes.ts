@@ -1,9 +1,9 @@
 import { Routes } from '@angular/router';
-import { LoginComponent } from './pages/login/login.component';
+import { BackupComponent } from './components/backup/backup.component';
 
 export const routes: Routes = [
     {
-        path: 'login',
-        component: LoginComponent
+        path: 'backup',
+        component: BackupComponent
     }
 ];
