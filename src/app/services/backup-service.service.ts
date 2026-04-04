@@ -20,4 +20,8 @@ export class BackupService {
   restaurarBackup(fileName: string): Observable<string> {
     return this.http.post(`${this.API_URL}/restore?fileName=${fileName}`, {}, { responseType: 'text' });
   }
+
+  listarArquivos(): Observable<string[]> {
+  return this.http.get<string[]>(`${this.API_URL}/files`);
+}
 }
